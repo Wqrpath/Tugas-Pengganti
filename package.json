@@ -1,0 +1,61 @@
+{
+  "name": "microservices-demo",
+  "version": "1.0.0",
+  "description": "Microservices demo with REST API, GraphQL, API Gateway, and Next.js frontend",
+  "scripts": {
+    "dev": "docker-compose -f docker-compose.dev.yml up --build",
+    "start": "docker-compose up --build",
+    "stop": "docker-compose down",
+    "clean": "docker-compose down -v --rmi all",
+    "install:all": "npm run install:rest && npm run install:graphql && npm run install:gateway && npm run install:frontend",
+    "install:rest": "cd services/rest-api && npm install",
+    "install:graphql": "cd services/graphql-api && npm install",
+    "install:gateway": "cd api-gateway && npm install",
+    "install:frontend": "cd frontend-app && npm install"
+  },
+  "keywords": [
+    "microservices",
+    "rest",
+    "graphql",
+    "api-gateway",
+    "nextjs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "jsonwebtoken": "9.0.2",
+    "axios": "1.13.2",
+    "express": "5.1.0",
+    "http-proxy-middleware": "3.0.5",
+    "cors": "2.8.5",
+    "helmet": "8.1.0",
+    "express-rate-limit": "8.2.1",
+    "dotenv": "17.2.3",
+    "@apollo/client": "4.0.9",
+    "apollo-server-express": "3.13.0",
+    "graphql-subscriptions": "3.0.0",
+    "uuid": "13.0.0",
+    "http": "0.0.1-security",
+    "apollo-server-core": "3.13.0",
+    "@graphql-tools/schema": "10.0.29",
+    "ws": "8.18.3",
+    "graphql-ws": "6.0.6",
+    "joi": "18.0.1",
+    "next": "16.0.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "lucide-react": "0.553.0",
+    "tailwind-merge": "3.4.0",
+    "tailwindcss-animate": "1.0.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.5",
+    "@types/react-dom": "19.2.3",
+    "@types/node": "24.10.1",
+    "tailwindcss": "4.1.17",
+    "typescript": "5.9.3",
+    "postcss": "8.5.6"
+  }
+}
