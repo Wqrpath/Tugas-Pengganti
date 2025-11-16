@@ -15,6 +15,16 @@ const users = [
     password: 'password123', 
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString()
+  },
+  {
+    id: '2',
+    name: 'Admin Task Hub',
+    email: 'admin@taskhub.com',
+    age: 25,
+    role: 'admin',
+    password: 'password123', 
+    createdAt: new Date().toISOString(),
+    updatedAt: new Date().toISOString()
   }
 ];
 const teams = [
